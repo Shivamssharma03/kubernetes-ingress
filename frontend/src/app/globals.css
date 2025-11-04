@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "react-toastify/dist/ReactToastify.css";
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-image: url("/images/bg-sticker.png"),
+    linear-gradient(
+      90deg,
+      #0554AD75 0%,
+      #00E9FABF 24%,
+      #13DE048A 54%,
+      #15B0E5BF 79%,
+      #1578E185 100%
+    );
+  background-repeat: no-repeat, no-repeat;
+  background-size: cover, cover;
+  background-position: center, center;
+  background-attachment: fixed, fixed; /* optional */
+}

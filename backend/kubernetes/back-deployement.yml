@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+      - name: backend
+        image: shivamclb/backend-m:v1
+        ports:
+        - containerPort: 5001
+        volumeMounts:
+        - name: env-volume
+          mountPath: /app/.env.production    # Path inside container
+          subPath: .env.production           # Single file from ConfigMap
+      volumes:
+      - name: env-volume
+        configMap:
+          name: backend-env-file

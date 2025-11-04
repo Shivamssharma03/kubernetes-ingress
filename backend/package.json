@@ -1,0 +1,38 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "cross-env NODE_ENV=production node server.js",
+     "dev": "cross-env NODE_ENV=local nodemon server.js",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@livekit/components-react": "^2.9.14",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.7.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "firebase": "^12.0.0",
+    "firebase-admin": "^12.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "livekit-server-sdk": "^2.13.3",
+    "mongoose": "^8.17.1",
+    "multer": "^1.4.5-lts.1",
+    "multer-storage-cloudinary": "^1.0.2",
+    "nodemailer": "^6.9.1",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "cross-env": "^10.1.0"
+  }
+}
